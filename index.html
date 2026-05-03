@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CryptoRestore — Разблокировка криптоактивов</title>
+  <meta name="description" content="Профессиональное восстановление доступа к криптокошелькам, возврат средств с заблокированных бирж и восстановление аккаунтов." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">&#9670;</span>
+        CryptoRestore
+      </a>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#how-it-works">Как работаем</a>
+        <a href="#why-us">О нас</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="#contact" class="btn btn--primary header__cta">Оставить заявку</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#services" class="mobile-nav__link">Услуги</a>
+      <a href="#how-it-works" class="mobile-nav__link">Как работаем</a>
+      <a href="#why-us" class="mobile-nav__link">О нас</a>
+      <a href="#contact" class="mobile-nav__link">Контакты</a>
+      <a href="#contact" class="btn btn--primary mobile-nav__cta">Оставить заявку</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__badge">&#128274; Профессиональное восстановление криптоактивов</div>
+      <h1 class="hero__title">
+        Потеряли доступ<br/>
+        к <span class="highlight">криптовалюте?</span><br/>
+        Мы поможем.
+      </h1>
+      <p class="hero__subtitle">
+        Разблокируем кошельки, возвращаем средства с заблокированных бирж
+        и восстанавливаем доступ к аккаунтам. Конфиденциально и без предоплаты.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary btn--lg">Получить бесплатную консультацию</a>
+        <a href="#how-it-works" class="btn btn--ghost btn--lg">Как это работает</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__value">500+</span>
+          <span class="stat__label">решённых кейсов</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__value">94%</span>
+          <span class="stat__label">успешных возвратов</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__value">5 лет</span>
+          <span class="stat__label">на рынке</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__value">24/7</span>
+          <span class="stat__label">поддержка</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">Наши услуги</span>
+        <h2 class="section__title">Что мы восстанавливаем</h2>
+        <p class="section__desc">Работаем с любыми ситуациями потери доступа к криптоактивам</p>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon">&#128273;</div>
+          <h3 class="service-card__title">Разблокировка кошельков</h3>
+          <p class="service-card__desc">
+            Забытый пароль, утерянная seed-фраза, повреждённый файл кошелька —
+            восстанавливаем доступ к Bitcoin, Ethereum, Tron и другим сетям.
+          </p>
+          <ul class="service-card__list">
+            <li>Брутфорс и восстановление паролей</li>
+            <li>Частичное восстановление seed-фразы</li>
+            <li>Работа с аппаратными кошельками</li>
+            <li>MetaMask, Trust Wallet, Exodus и др.</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Подать заявку &rarr;</a>
+        </div>
+
+        <div class="service-card service-card--featured">
+          <div class="service-card__badge">Популярно</div>
+          <div class="service-card__icon">&#128184;</div>
+          <h3 class="service-card__title">Возврат с бирж</h3>
+          <p class="service-card__desc">
+            Средства заморожены или заблокированы на бирже? Помогаем с
+            юридическим и техническим давлением на платформу для возврата средств.
+          </p>
+          <ul class="service-card__list">
+            <li>Binance, Bybit, OKX, Kraken и др.</li>
+            <li>Работа с юридическими документами</li>
+            <li>Верификация и KYC-разблокировка</li>
+            <li>Представление интересов клиента</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Подать заявку &rarr;</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">&#128100;</div>
+          <h3 class="service-card__title">Восстановление аккаунтов</h3>
+          <p class="service-card__desc">
+            Утерян доступ к аккаунту биржи или сервиса? Восстанавливаем через
+            официальные каналы поддержки и верификацию личности.
+          </p>
+          <ul class="service-card__list">
+            <li>Восстановление по email / номеру телефона</li>
+            <li>Отмена несанкционированных изменений</li>
+            <li>2FA сброс и верификация</li>
+            <li>Взаимодействие со службой поддержки</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Подать заявку &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--dark" id="how-it-works">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">Процесс</span>
+        <h2 class="section__title">Как мы работаем</h2>
+        <p class="section__desc">Прозрачный процесс от заявки до результата</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <div class="step__body">
+            <h3 class="step__title">Бесплатная консультация</h3>
+            <p class="step__desc">Оставляете заявку, мы связываемся в течение 30 минут. Оцениваем ситуацию и даём честный прогноз по вашему кейсу.</p>
+          </div>
+        </div>
+        <div class="step__arrow">&#8594;</div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <div class="step__body">
+            <h3 class="step__title">Анализ и план</h3>
+            <p class="step__desc">Детально изучаем ситуацию, разрабатываем стратегию. Прозрачно сообщаем о вероятности успеха и сроках.</p>
+          </div>
+        </div>
+        <div class="step__arrow">&#8594;</div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <div class="step__body">
+            <h3 class="step__title">Работа над кейсом</h3>
+            <p class="step__desc">Запускаем процесс восстановления. Держим вас в курсе на каждом этапе. Все данные защищены NDA.</p>
+          </div>
+        </div>
+        <div class="step__arrow">&#8594;</div>
+        <div class="step">
+          <div class="step__num">04</div>
+          <div class="step__body">
+            <h3 class="step__title">Результат и выплата</h3>
+            <p class="step__desc">Оплата только по факту успешного результата. Вы получаете доступ к активам — мы получаем вознаграждение.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">Почему мы</span>
+        <h2 class="section__title">Наши преимущества</h2>
+        <p class="section__desc">То, что отличает нас от других компаний</p>
+      </div>
+      <div class="advantages">
+        <div class="advantage">
+          <div class="advantage__icon">&#9889;</div>
+          <h3 class="advantage__title">Без предоплаты</h3>
+          <p class="advantage__desc">Берём оплату только за успешный результат. Никакого риска с вашей стороны.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__icon">&#128274;</div>
+          <h3 class="advantage__title">Полная конфиденциальность</h3>
+          <p class="advantage__desc">Подписываем NDA с каждым клиентом. Ваши данные никогда не передаются третьим лицам.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__icon">&#128081;</div>
+          <h3 class="advantage__title">Опытная команда</h3>
+          <p class="advantage__desc">Команда из криптографов, юристов и бывших сотрудников крупных бирж с опытом 5+ лет.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__icon">&#127758;</div>
+          <h3 class="advantage__title">Работаем по всему миру</h3>
+          <p class="advantage__desc">Принимаем клиентов из любой страны. Работаем удалённо, безопасно и эффективно.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__icon">&#128200;</div>
+          <h3 class="advantage__title">94% успех</h3>
+          <p class="advantage__desc">Высокий процент успешных кейсов — результат глубокой экспертизы и правильного отбора дел.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__icon">&#128172;</div>
+          <h3 class="advantage__title">Поддержка 24/7</h3>
+          <p class="advantage__desc">На связи в любое время. Вы всегда знаете статус своего дела и можете задать вопрос.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="section section--dark" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info">
+          <span class="section__tag">Связь</span>
+          <h2 class="section__title">Оставить заявку</h2>
+          <p class="contact__desc">
+            Заполните форму — мы свяжемся с вами в течение 30 минут.
+            Первичная консультация бесплатна и ни к чему не обязывает.
+          </p>
+          <div class="contact__features">
+            <div class="contact__feature">
+              <span class="contact__feature-icon">&#10003;</span>
+              Ответ в течение 30 минут
+            </div>
+            <div class="contact__feature">
+              <span class="contact__feature-icon">&#10003;</span>
+              Бесплатная оценка кейса
+            </div>
+            <div class="contact__feature">
+              <span class="contact__feature-icon">&#10003;</span>
+              Строгая конфиденциальность
+            </div>
+            <div class="contact__feature">
+              <span class="contact__feature-icon">&#10003;</span>
+              Оплата только за результат
+            </div>
+          </div>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="name">Ваше имя *</label>
+              <input class="form__input" type="text" id="name" name="name" placeholder="Иван Иванов" required />
+              <span class="form__error" id="nameError"></span>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="contact">Telegram / Email *</label>
+              <input class="form__input" type="text" id="contact" name="contact" placeholder="@username или email@mail.com" required />
+              <span class="form__error" id="contactError"></span>
+            </div>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="service">Тип проблемы *</label>
+            <select class="form__input form__select" id="service" name="service" required>
+              <option value="">— Выберите услугу —</option>
+              <option value="wallet">Разблокировка кошелька</option>
+              <option value="exchange">Возврат средств с биржи</option>
+              <option value="account">Восстановление аккаунта</option>
+              <option value="other">Другое</option>
+            </select>
+            <span class="form__error" id="serviceError"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="amount">Примерная сумма активов (USD)</label>
+            <input class="form__input" type="text" id="amount" name="amount" placeholder="Например: 5000" />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="description">Опишите ситуацию *</label>
+            <textarea class="form__input form__textarea" id="description" name="description" placeholder="Расскажите подробнее: что случилось, какие данные есть, что уже пробовали..." required></textarea>
+            <span class="form__error" id="descriptionError"></span>
+          </div>
+          <div class="form__group form__checkbox-group">
+            <label class="form__checkbox">
+              <input type="checkbox" id="agree" name="agree" required />
+              <span class="form__checkbox-box"></span>
+              <span class="form__checkbox-label">Я согласен на обработку персональных данных и соблюдение конфиденциальности</span>
+            </label>
+            <span class="form__error" id="agreeError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full btn--lg" id="submitBtn">
+            Отправить заявку
+          </button>
+          <div class="form__success" id="formSuccess">
+            <span>&#10003;</span> Заявка отправлена! Мы свяжемся с вами в течение 30 минут.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <span class="logo__icon">&#9670;</span>
+          CryptoRestore
+        </a>
+        <p class="footer__tagline">Профессиональное восстановление криптоактивов</p>
+      </div>
+      <div class="footer__links">
+        <a href="#services">Услуги</a>
+        <a href="#how-it-works">Как работаем</a>
+        <a href="#why-us">О нас</a>
+        <a href="#contact">Контакты</a>
+      </div>
+      <div class="footer__copy">
+        &copy; 2025 CryptoRestore. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
